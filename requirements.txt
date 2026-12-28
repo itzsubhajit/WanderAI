@@ -1,0 +1,6 @@
+streamlit
+groq
+requests
+pandas
+pydantic>=2,<3
+pydeck
